@@ -1,2 +1,29 @@
 # CodeGalaxy-AI-Agent
-CodeGuardian AI is an AI-powered debugging assistant that analyses code, detects potential bugs, explains errors, and suggests fixes to help developers debug faster and write more reliable code.
+CodeGalaxy AI is an AI-powered debugging assistant that analyses code, detects potential bugs, explains errors, and suggests fixes to help developers debug faster and write more reliable code.
+## Problem
+Finding and fixing bugs in a codebase can be time-consuming, especially for beginners. Developers often struggle to understand error messages and identify the actual cause of problems.
+
+## Proposed Solution
+CodeGalaxy AI analyses project files and error logs, identifies potential issues, explains their root causes, and suggests solutions using AI.
+
+## Planned Features
+- Upload a project as a ZIP file.
+- Scan and analyse source code.
+- Detect potential bugs and errors.
+- Explain the root cause of issues.
+- Generate AI-powered code fixes.
+- Compare original and corrected code.
+- Verify fixes through automated testing.
+
+## Tech Stack
+- Frontend: React + Vite
+- Backend: Python + FastAPI
+- AI: Ollama / AI API(Gemini)
+- Database: SQLite
+- Testing: Pytest
+
+## Project Status
+Currently under development. Building the first working MVP.
+
+## Goal
+To make debugging easier, faster, and more understandable for developers.
