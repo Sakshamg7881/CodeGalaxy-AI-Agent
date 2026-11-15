@@ -42,3 +42,5 @@ node index.js
 
 ## Goal
 To make debugging easier, faster, and more understandable for developers.
+
+*NOTE- IMPORTANT: PLEASE USE YOUR OWN GEMINI API KEY. DO NOT USE OR SHARE ANYONE ELSE'S API KEY.
