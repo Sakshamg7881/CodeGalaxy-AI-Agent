@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CodeGalaxy AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Markdown -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- HTML Sanitizer -->
+    <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+
+    <!-- Syntax Highlighting -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">✦</div>
+                <h2>CodeGalaxy <span>AI</span></h2>
+            </div>
+
+            <button id="newChatBtn" class="new-chat">
+                <span>＋</span> New Chat
+            </button>
+
+            <div class="history-heading">
+                YOUR CONVERSATIONS
+            </div>
+
+            <div id="chatHistory" class="chat-history"></div>
+
+            <div class="sidebar-footer">
+                <div class="profile-icon">C</div>
+                <div>
+                    <strong>CodeGalaxy AI</strong>
+                    <small>Personal AI Assistant</small>
+                </div>
+            </div>
+
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar">
+                <button id="mobileMenu" class="mobile-menu">☰</button>
+                <h3>CodeGalaxy AI</h3>
+                <span class="online-status">● Online</span>
+            </header>
+
+            <section id="chatBox" class="chat-box">
+
+                <div id="welcome" class="welcome">
+
+                    <div class="welcome-icon">✦</div>
+
+                    <h1>Where should we start?</h1>
+
+                    <p>
+                        Your AI assistant for coding, learning and problem solving.
+                    </p>
+
+                    <div class="suggestions">
+
+                        <button data-prompt="Explain JavaScript closures with examples.">
+                            💻 Explain JavaScript
+                        </button>
+
+                        <button data-prompt="Find and fix bugs in my code.">
+                            🐛 Debug my code
+                        </button>
+
+                        <button data-prompt="Create a beginner-friendly DSA roadmap in Java.">
+                            📚 Learn DSA
+                        </button>
+
+                        <button data-prompt="Give me a new web development project idea.">
+                            🚀 Project ideas
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <footer class="input-area">
+
+                <div class="input-container">
+
+                    <textarea
+                        id="userInput"
+                        rows="1"
+                        placeholder="Message CodeGalaxy AI..."
+                    ></textarea>
+
+                    <button id="sendBtn" title="Send message">
+                        ↑
+                    </button>
+
+                </div>
+
+                <p class="disclaimer">
+                    CodeGalaxy AI can make mistakes. Verify important information.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
